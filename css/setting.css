@@ -1,0 +1,62 @@
+@font-face {
+  font-family: wilkysta;
+  src: url(../font/wilkysta.ttf);
+}
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f0eadc;
+
+  font-family: "Playfair Display", serif;
+}
+a {
+  color: black;
+}
+
+.wilkysta {
+  font-family: wilkysta;
+}
+
+/*-----slider----*/
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.swiper-slide img {
+  display: block;
+  object-fit: cover;
+}
+.slider {
+  width: 100%;
+  height: 400px;
+}
+
+/*----- footer------*/
+footer a {
+  color: white;
+  display: inline-block;
+  margin-left: 5px;
+}
+.menumobile {
+  background: rgba(255, 255, 255, 0.2); /* رنگ سفید شفاف */
+  backdrop-filter: blur(5px); /* بلور شیشه‌ای */
+  -webkit-backdrop-filter: blur(10px);
+  transform: translateX(-50%);
+  z-index: 1000;
+  border-radius: 15px 15px 0 0;
+}
+.menusvg {
+  width: 30px;
+}
